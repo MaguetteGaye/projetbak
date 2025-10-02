@@ -1,0 +1,371 @@
+:root {
+  --yellow: #FFDE00;
+  --green: #00853F;
+  --red: #CE1126;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+}
+
+                                        /* header */
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    width: 100%;
+    background-color: var(--yellow);
+}
+
+.logo{
+    width: 50%;
+}
+
+.logo img{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+}
+
+.nomenu{
+    width: 50%;
+}
+.nomenu ul{
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    gap: 50px;
+    font-size: 26px;
+}
+
+.nomenu ul li a{
+    text-decoration: none;
+    color: black;
+}
+
+.nomenu ul li a:hover{
+    border: 1px solid var(--green);
+    padding: 5px;
+    border-radius: 5px;
+    background: var(--green);
+    color: white;
+}
+
+.nomenu ul li a:active{
+    border: 3px solid var(--red);
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+                                        /* header fin */
+
+                                        /* section hero*/
+
+.hero{
+    height: 80vh;
+    align-items: center;
+    background-image: url(image/vitrine.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+@keyframes Text-transformation{
+    0%{
+        text-transform: uppercase;
+        color: var(--red);
+    }
+    50%{
+        text-transform: lowercase;
+        color: var(--green);
+        font-size: 40px;
+    }
+    100%{
+        text-transform: normal;
+        color: var(--yellow);
+    }
+
+}
+
+.slogan{
+    text-align: center;
+    color: var(--yellow);
+    padding: 16%;
+}
+
+.slogan h1{
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 10px;
+    font-size: 40px;
+    animation-name: Text-transformation;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    
+}
+                            
+                                        /* fin section hero */
+
+                                        /* section a propos */
+
+.a-propos{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px 10%;
+    gap: 30px;
+}
+
+.a-propos .txtapro{
+    width: 50%;
+}
+
+.a-propos h2{
+    font-size: 50px;
+    color: var(--red);
+    padding: 20px;
+}
+
+.txtapro p{
+    color: var(--green);
+    font-size: 26px;
+}
+
+.txtapro button{
+    background-color: var(--green);
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-left: 80%;
+}
+.txtapro a{
+    text-decoration: none;
+    color: white;
+}
+
+.txtapro button:hover{
+    background-color: var(--red);
+}
+
+.a-propos .imgapro{
+    width: 50%;
+}
+
+.a-propos .imgapro img{
+    width: 100%;
+    height: 520px;
+    
+}
+
+                                    /* fin section a propos */
+
+                                    /* section produit et service */
+.Produits-Services{
+    width: 100%;
+    padding: 10px 20px;
+}
+
+.prix{
+    color: var(--red);
+    font-size: 20px;
+    padding: 10px;
+    border: 1px solid yellow;
+    background-color: var(--yellow);
+}
+
+.Produits-Services h2{
+    color: #CE1126;
+    background-color: #FFDE00;
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 40px;
+}
+
+.produitsec1{
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 40px;
+    
+}
+
+.produitsec1 img{
+    width: 350px;
+    height: 400px;
+}
+
+.produitsec1 .inf1{
+    text-align: center;
+}
+
+.produit1{
+    border: 1px solid  red;
+    padding: 10px;
+}
+
+.inf{
+    text-align: center;
+}
+
+.inf2{
+    text-align: center;
+}
+.inf p{
+    padding-bottom: 10px;
+}
+.inf2 p{
+    padding-bottom: 10px;
+}
+.produitsec2{
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.produitsec2 img{
+    width: 350px;
+    height: 400px;
+}
+
+.produit1:hover{
+    background-color: #00853F;
+    border: 2px solid yellow;
+    color: white;
+}
+
+.produit1:hover .prix{
+    color: var(--yellow);
+    font-size: 20px;
+    padding: 10px;
+    border: 1px solid yellow;
+    background-color: var(--red);
+}
+
+                                    /* fin section produit et service */
+
+                                    /* footer */
+
+.footer{
+    background-color: var(--yellow);
+    padding: 30px;
+}
+
+.footer h3{
+    text-align: center;
+    padding-bottom: 20px;
+    animation-name: Text-transformation;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+.footer .info{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    padding-bottom: 40px;
+}
+
+.footer .socials{
+    display: flex;
+    gap: 50px;
+    justify-content:center;
+}
+
+.socials a{
+    color: var(--red);
+    border: 1px solid yellow;
+    padding: 15px;
+    background-color: var(--green);
+}
+
+.socials a:hover{
+    color: var(--red);
+    border: 1px solid green;
+    padding: 20px;
+    background-color: var(--yellow);
+
+}
+
+
+                                                    /* fin footer */
+
+
+                                                    /* contact css */
+
+.conatct{
+    border: 1px solid yellow;
+    padding: 40px 30px;
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+
+.con{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 30px;
+}
+
+.con label{
+    font-size: 20px;
+}
+
+.con input{
+   padding: 10px;
+   border: 2px solid red;
+   border-top: none;
+   border-left: none;
+   border-right: none;
+}
+
+.con textarea{
+    padding: 20px;
+    border: 2px solid red;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+.conatct button{
+    background-color: var(--green);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-left: 80%;
+}
+.conatct button:hover {
+    background-color: var(--red);
+}
+
+.conatct a{
+    text-decoration: none;
+    color: #CE1126;
+    font-size: 20px;
+    background: yellow;
+    padding: 10px;
+}
+
+
+
+
